@@ -1,0 +1,64 @@
+/**
+ * Global LESS entrypoint.
+ * Imports layered partials and applies theme output for light (default) and dark scopes.
+ */
+@import './tokens.less';
+@import './mixins.less';
+@import './base.less';
+@import './layout.less';
+@import './components.less';
+@import './pages.less';
+
+.base-static();
+.layout-static();
+.components-static();
+.pages-static();
+
+.apply-theme(
+  @bg,
+  @surface,
+  @surface-muted,
+  @text,
+  @text-muted,
+  @border,
+  @divider,
+  @danger,
+  @danger-soft,
+  @shadow-surface
+) {
+  .base-theme(@bg, @text);
+  .layout-theme(@surface, @text, @text-muted, @border, @danger);
+  .components-theme(@surface, @text, @text-muted, @border, @divider, @danger, @danger-soft);
+  .pages-root-theme(@bg);
+  .pages-theme(@bg, @surface, @surface-muted, @text, @text-muted, @border, @shadow-surface);
+}
+
+/* Default light theme */
+.apply-theme(
+  @light-color-bg,
+  @light-color-surface,
+  @light-color-surface-muted,
+  @light-color-text,
+  @light-color-text-muted,
+  @light-color-border,
+  @light-color-divider,
+  @color-danger,
+  @light-color-danger-soft,
+  @light-shadow-surface
+);
+
+/* Dark theme scope */
+[data-theme='dark'] {
+  .apply-theme(
+    @dark-color-bg,
+    @dark-color-surface,
+    @dark-color-surface-muted,
+    @dark-color-text,
+    @dark-color-text-muted,
+    @dark-color-border,
+    @dark-color-divider,
+    @color-danger,
+    @dark-color-danger-soft,
+    @dark-shadow-surface
+  );
+}

@@ -1,0 +1,25 @@
+.base-static() {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: @font-family-sans;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2 {
+    font-family: @font-family-display;
+    letter-spacing: -0.015em;
+  }
+}
+
+.base-theme(@bg, @text) {
+  body {
+    background: @bg;
+    color: @text;
+  }
+}

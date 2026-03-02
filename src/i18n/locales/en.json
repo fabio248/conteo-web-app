@@ -1,0 +1,64 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "language": "Language",
+    "email": "Email",
+    "password": "Password",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "signOut": "Sign Out",
+    "save": "Save",
+    "error": "Error",
+    "locale": {
+      "en": "English",
+      "es": "Spanish",
+      "pt": "Portuguese"
+    }
+  },
+  "layout": {
+    "appName": "Expensive Tracker",
+    "dashboard": "Dashboard",
+    "expenses": "Expenses",
+    "plan": "Plan"
+  },
+  "auth": {
+    "title": "Expensive Tracker",
+    "createAccount": "Create your account",
+    "signInAccount": "Sign in to your account",
+    "placeholderEmail": "you@example.com",
+    "placeholderPassword": "Your password",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "continueGoogle": "Continue with Google",
+    "alreadyHave": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "or": "or",
+    "fallbackError": "Authentication failed",
+    "confirmEmail": "Check your email to confirm your account"
+  },
+  "dashboard": {
+    "loading": "Loading dashboard...",
+    "title": "Dashboard",
+    "totalSpent": "Total Spent",
+    "transactions": "Transactions",
+    "categories": "Categories",
+    "spendingByCategory": "Spending by Category"
+  },
+  "expenses": {
+    "loading": "Loading expenses...",
+    "title": "Expenses",
+    "addExpense": "+ Add Expense",
+    "cancelAdd": "Cancel",
+    "amount": "Amount",
+    "date": "Date",
+    "description": "Description",
+    "category": "Category",
+    "selectCategory": "Select category",
+    "saveExpense": "Save Expense",
+    "empty": "No expenses yet. Add your first one!",
+    "deleteConfirm": "Delete this expense?",
+    "loadFailed": "Failed to load expenses",
+    "createFailed": "Failed to create expense",
+    "deleteFailed": "Failed to delete expense"
+  }
+}

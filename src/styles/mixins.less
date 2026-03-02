@@ -1,0 +1,26 @@
+/* Shared style primitives for layered LESS styles. */
+
+.surface-card(@surface, @radius, @shadow) {
+  background: @surface;
+  border-radius: @radius;
+  box-shadow: @shadow;
+}
+
+.control-base(@height, @radius, @border, @surface, @text) {
+  min-height: @height;
+  border: 1px solid @border;
+  border-radius: @radius;
+  background: @surface;
+  color: @text;
+}
+
+.button-reset() {
+  border: none;
+  cursor: pointer;
+}
+
+.flex-center() {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

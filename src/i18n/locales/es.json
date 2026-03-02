@@ -1,0 +1,64 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "language": "Idioma",
+    "email": "Correo",
+    "password": "Contrasena",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "signOut": "Cerrar sesion",
+    "save": "Guardar",
+    "error": "Error",
+    "locale": {
+      "en": "Ingles",
+      "es": "Espanol",
+      "pt": "Portugues"
+    }
+  },
+  "layout": {
+    "appName": "Expensive Tracker",
+    "dashboard": "Panel",
+    "expenses": "Gastos",
+    "plan": "Plan"
+  },
+  "auth": {
+    "title": "Expensive Tracker",
+    "createAccount": "Crea tu cuenta",
+    "signInAccount": "Inicia sesion en tu cuenta",
+    "placeholderEmail": "tu@ejemplo.com",
+    "placeholderPassword": "Tu contrasena",
+    "signIn": "Iniciar sesion",
+    "signUp": "Registrarse",
+    "continueGoogle": "Continuar con Google",
+    "alreadyHave": "Ya tienes una cuenta?",
+    "noAccount": "No tienes una cuenta?",
+    "or": "o",
+    "fallbackError": "Error de autenticacion",
+    "confirmEmail": "Revisa tu correo para confirmar tu cuenta"
+  },
+  "dashboard": {
+    "loading": "Cargando panel...",
+    "title": "Panel",
+    "totalSpent": "Total gastado",
+    "transactions": "Transacciones",
+    "categories": "Categorias",
+    "spendingByCategory": "Gasto por categoria"
+  },
+  "expenses": {
+    "loading": "Cargando gastos...",
+    "title": "Gastos",
+    "addExpense": "+ Agregar gasto",
+    "cancelAdd": "Cancelar",
+    "amount": "Monto",
+    "date": "Fecha",
+    "description": "Descripcion",
+    "category": "Categoria",
+    "selectCategory": "Selecciona una categoria",
+    "saveExpense": "Guardar gasto",
+    "empty": "Aun no hay gastos. Agrega el primero!",
+    "deleteConfirm": "Eliminar este gasto?",
+    "loadFailed": "No se pudieron cargar los gastos",
+    "createFailed": "No se pudo crear el gasto",
+    "deleteFailed": "No se pudo eliminar el gasto"
+  }
+}

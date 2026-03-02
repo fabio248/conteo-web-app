@@ -1,0 +1,174 @@
+.components-static() {
+  .login-card > p {
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group {
+    margin-bottom: 1rem;
+    text-align: left;
+
+    label {
+      display: block;
+      font-size: @font-size-body-xs;
+      font-weight: @font-weight-medium;
+      margin-bottom: 0.25rem;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 0.625rem 0.75rem;
+      font-size: @font-size-body-md;
+      transition: border-color 0.2s;
+    }
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .btn-primary {
+    width: 100%;
+    height: @control-height-lg;
+    padding: 0.625rem;
+    .button-reset();
+    border-radius: @radius-md;
+    font-size: @font-size-body-md;
+    transition: background 0.2s;
+  }
+
+  .btn-google {
+    width: 100%;
+    height: @control-height-md;
+    padding: 0.625rem;
+    border-radius: @radius-md;
+    font-size: @font-size-body-md;
+    cursor: pointer;
+  }
+
+  .btn-link {
+    background: none;
+    .button-reset();
+    font-size: inherit;
+  }
+
+  .btn-delete {
+    background: none;
+    .button-reset();
+    font-size: @font-size-body-xs;
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    margin: 1.5rem 0;
+
+    &::before,
+    &::after {
+      content: '';
+      flex: 1;
+      border-top-width: 1px;
+      border-top-style: solid;
+    }
+
+    span {
+      padding: 0 0.75rem;
+      font-size: @font-size-body-xs;
+    }
+  }
+
+  .toggle-auth {
+    margin-top: 1rem;
+    font-size: @font-size-body-xs;
+  }
+
+  .error-message {
+    padding: 0.75rem;
+    border-radius: @radius-md;
+    margin-bottom: 1rem;
+    font-size: @font-size-body-xs;
+  }
+
+  .loading {
+    display: flex;
+    justify-content: center;
+    padding: 3rem;
+  }
+}
+
+.components-theme(
+  @surface,
+  @text,
+  @text-muted,
+  @border,
+  @divider,
+  @danger,
+  @danger-soft
+) {
+  .login-card > p {
+    color: @text-muted;
+  }
+
+  .form-group {
+    input,
+    select {
+      .control-base(@control-height-md, @radius-md, @border, @surface, @text);
+
+      &:focus {
+        outline: none;
+        border-color: @color-brand-500;
+      }
+    }
+  }
+
+  .btn-primary {
+    background: @color-brand-500;
+    box-shadow: @shadow-brand;
+    color: #ffffff;
+
+    &:hover {
+      background: @color-brand-600;
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+
+  .btn-google {
+    .control-base(@control-height-md, @radius-md, @border, @surface, @text);
+  }
+
+  .btn-link {
+    color: @color-brand-500;
+  }
+
+  .btn-delete {
+    color: @danger;
+  }
+
+  .divider {
+    color: @text-muted;
+
+    &::before,
+    &::after {
+      border-top-color: @divider;
+    }
+  }
+
+  .toggle-auth {
+    color: @text-muted;
+  }
+
+  .error-message {
+    background: @danger-soft;
+    color: @danger;
+  }
+
+  .loading {
+    color: @text-muted;
+  }
+}
